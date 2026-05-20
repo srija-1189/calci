@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "simple-calculator-app/src/**/*",
+      "use": "@vercel/static"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/",
+      "dest": "/simple-calculator-app/src/index.html"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/simple-calculator-app/src/$1"
+    }
+  ]
+}
