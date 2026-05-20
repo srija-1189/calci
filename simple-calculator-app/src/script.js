@@ -72,5 +72,5 @@ function clear() {
 }
 
 function updateDisplay(value) {
-    display.innerText = value;
+    display.value = value;
 }
